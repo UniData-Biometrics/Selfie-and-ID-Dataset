@@ -1,33 +1,45 @@
 # Document Dataset - 65,000+ photos
 
-The dataset contains **65,000+** photos of **5,000+** people from **40+** countries, featuring selfie images paired with identity documents for **facial recognition**, **Know Your Customer (KYC)**, and **re-identification** tasks. It is designed to enhance **verification systems**, improve **recognition models**, and support **biometric research**.  — **[Get the data](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)**
+![selfieID](Selfie_with_ID_collage_set2.png)
 
-## Dataset characteristics:
-| **Characteristic**       | **Data**                                                                 |
-|--------------------------|--------------------------------------------------------------------------|
-| **Description**          | Photos of individuals and their identification documents for facial recognition tasks. |
-| **Data types**           | Image                                                                   |
-| **Tasks**                | Face recognition, Computer Vision, Biometric Verification               |
-| **Total images**         | 65,000+                                                                 |
-| **Total people**         | 5,000+                                                                  |
-| **Files per set**        | 15 (13 selfies + 2 document photos)                                     |
-| **Labeling**             | Metadata (age, gender, ethnicity) + technical characteristics           |
-| **Gender distribution**  | Male, Female                                                            |
-| **Ethnicity**            | Caucasian (90%), African (10%)                                          |
-| **Countries covered**    | 40+                                                                     |
-| **Document types**       | Passports, driver licenses, student cards, health certificates, bank/transport cards, etc. |
+A biometric dataset of **4,629 people** from **99 countries**. Every person took **13 selfies** and added **2 photos from 2 different ID documents** (e.g. a passport photo) — **69,435 images** in total for training and testing **selfie-to-ID face matching**, **identity verification** and **re-identification** models.
 
-### 📊 Sample dataset available! For full access, [contact us](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset) to discuss purchase terms.
+👉 **[Request the full dataset](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)**
 
-## Dataset structure
-- files  —  а folder of people's photos
-- Selie_ID — file contains metadata for all individuals in the dataset.
+## What's inside
+- **4,629 sets** — one set per person
+- **15 images per set** — 13 selfies + 2 photos from ID documents
+- **69,435 images**, mostly JPG (also HEIC and PNG)
+- **Documents:** passports, ID cards, driver licenses, student cards and other IDs
+- **Metadata:** age, gender, country, ethnicity, file format, resolution
 
-### 🧩 Like the dataset but need different data? We can collect a custom dataset just for you - learn more about our data collection services [here](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+## Who is in the dataset
+- **Gender:** 54% female, 46% male
+- **Age:** 12–74 years; 92% of people are 18–44
+- **Ethnicity:** European 77.6%, Hispanic 11.6%, African 5.9%, Asian 3.7%, Middle Eastern 1.0%
 
-## Similar Datasets:
-1. [iBeta Level 1 Dataset](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
-2. [Face Re-identification Image Dataset](https://unidata.pro/datasets/face-re-identification-image-dataset/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
-3. [2D Printed Photos Attacks and Replay Attacks Images Dataset](https://unidata.pro/datasets/2d-printed-photos-attacks-and-replay-attacks-images-dataset/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+## Where it helps
+- Selfie-to-document face matching in KYC flows
+- Remote onboarding for banks, fintech and telecom
+- Re-identification of the same person across photos taken at different times
+- Benchmarking face recognition models on real-world phone photos
 
-## 🌐 [UniData](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset) - your trusted data partner. Unique, accurate, thoroughly collected and annotated data designed to fuel your AI/ML success.
+## Repository structure
+- `files/` — one subfolder per set with 13 selfies and 2 ID photos
+- `Selfie_ID.csv` — sample metadata. The preview CSV uses a simplified one-row-per-set format.
+
+This repository contains a free sample. For the full dataset and pricing, [contact our team](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset).
+
+## Related biometric datasets
+- [iBeta Level 1 Dataset](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+- [iBeta Level 2 Dataset](https://unidata.pro/datasets/ibeta-level-2-video-attacks/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+- [Anti-Spoofing Real Videos Dataset](https://unidata.pro/datasets/face-anti-spoofing/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+- [Synthetic Passports Dataset](https://unidata.pro/datasets/synthetic-passports/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+- [Phone and Webcam Video Dataset](https://unidata.pro/datasets/phone-and-webcam-video/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+
+## Need a custom collection?
+We collect selfie and document datasets to your specification: countries, age groups, document types and devices. [Tell us what you need](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)
+
+---
+
+**[UniData](https://unidata.pro/datasets/selfie-with-id/?utm_source=github-biometrics&utm_medium=referral&utm_campaign=Selfie-and-ID-Dataset)** — ready-made datasets, data collection and annotation for AI/ML teams.
